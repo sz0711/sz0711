@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sebastian 👋
 
-<!--
-**sz0711/sz0711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🏗️ **Architect** · Microsoft **Dynamics 365** & **CRM** Specialist
+🚀 Building scalable business applications & intelligent integrations
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- ⚙️ Architecting enterprise solutions on **Dynamics 365** & the **Power Platform**
+- 🔌 Designing robust integrations — Azure Functions, MCP servers, APIs
+- 🧩 Building reusable frameworks for **Dataverse** plugins & PCF controls
+- 🤖 Exploring AI-assisted developer tooling
+
+### Tech I work with
+`Dynamics 365` · `Power Platform` · `Dataverse` · `C# / .NET` · `Azure` · `TypeScript` · `MCP`
+
+### Let's connect
+🌐 [sziemann.de](https://sziemann.de/) · 💼 [LinkedIn](https://www.linkedin.com/in/sziemann)
